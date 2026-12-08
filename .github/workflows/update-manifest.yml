@@ -39,6 +39,7 @@ jobs:
             },
             "bin": [
               ["EXE_PLACEHOLDER", "belt"],
+              ["EXE_PLACEHOLDER", "maku"],
               ["EXE_PLACEHOLDER", "infsh"],
               ["EXE_PLACEHOLDER", "inferencesh"]
             ],
@@ -50,6 +51,7 @@ jobs:
             "autoupdate": {
               "bin": [
                 ["inferencesh-cli-v$version-windows-amd64.exe", "belt"],
+                ["inferencesh-cli-v$version-windows-amd64.exe", "maku"],
                 ["inferencesh-cli-v$version-windows-amd64.exe", "infsh"],
                 ["inferencesh-cli-v$version-windows-amd64.exe", "inferencesh"]
               ],
@@ -66,12 +68,14 @@ jobs:
           sed -i "s|SHA_PLACEHOLDER|$SHA_WINDOWS|" bucket/belt.json
           # The zip ships the versioned exe name, not belt.exe.
           sed -i "s|EXE_PLACEHOLDER|inferencesh-cli-${VERSION}-windows-amd64.exe|g" bucket/belt.json
+          # The same manifest under the maku name, so `scoop install maku` works.
+          cp bucket/belt.json bucket/maku.json
 
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add bucket/belt.json
+          git add bucket/belt.json bucket/maku.json
           git commit -m "belt ${{ inputs.version }}"
           # main only moves through a PR (org ruleset, no bypass). The commit goes to
           # dev; inference-sh/cli's release opens the PR and merges it into main.
