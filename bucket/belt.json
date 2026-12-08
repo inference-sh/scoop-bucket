@@ -11,6 +11,7 @@
   },
   "bin": [
     ["inferencesh-cli-v1.30.5-windows-amd64.exe", "belt"],
+    ["inferencesh-cli-v1.30.5-windows-amd64.exe", "maku"],
     ["inferencesh-cli-v1.30.5-windows-amd64.exe", "infsh"],
     ["inferencesh-cli-v1.30.5-windows-amd64.exe", "inferencesh"]
   ],
@@ -22,6 +23,7 @@
   "autoupdate": {
     "bin": [
       ["inferencesh-cli-v$version-windows-amd64.exe", "belt"],
+      ["inferencesh-cli-v$version-windows-amd64.exe", "maku"],
       ["inferencesh-cli-v$version-windows-amd64.exe", "infsh"],
       ["inferencesh-cli-v$version-windows-amd64.exe", "inferencesh"]
     ],
