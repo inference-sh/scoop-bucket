@@ -1,19 +1,19 @@
 {
-  "version": "1.30.20",
+  "version": "1.30.21",
   "description": "CLI for inference.sh — run AI apps, manage skills, connect MCP servers",
   "homepage": "https://inference.sh",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://dist.inference.sh/cli/v1.30.20/inferencesh-cli-v1.30.20-windows-amd64.zip",
-      "hash": "9e8d3512e18b8f17d691c313a3ec4acfeb4fbb6a1814a809f7fddc6051c36b65"
+      "url": "https://dist.inference.sh/cli/v1.30.21/inferencesh-cli-v1.30.21-windows-amd64.zip",
+      "hash": "8864a5228cac35ee4c4d166b1beacd526f3d3db90434a9593eede8493eceac10"
     }
   },
   "bin": [
-    ["inferencesh-cli-v1.30.20-windows-amd64.exe", "belt"],
-    ["inferencesh-cli-v1.30.20-windows-amd64.exe", "maku"],
-    ["inferencesh-cli-v1.30.20-windows-amd64.exe", "infsh"],
-    ["inferencesh-cli-v1.30.20-windows-amd64.exe", "inferencesh"]
+    ["inferencesh-cli-v1.30.21-windows-amd64.exe", "belt"],
+    ["inferencesh-cli-v1.30.21-windows-amd64.exe", "maku"],
+    ["inferencesh-cli-v1.30.21-windows-amd64.exe", "infsh"],
+    ["inferencesh-cli-v1.30.21-windows-amd64.exe", "inferencesh"]
   ],
   "checkver": {
     "url": "https://dist.inference.sh/cli/manifest.json",
